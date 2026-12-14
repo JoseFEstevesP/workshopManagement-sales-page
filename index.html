@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Workshop Management — Sistema de Gestión de Taller Mecánico (Proyecto en Venta)</title>
+  <meta name="description" content="Sistema de gestión de taller mecánico con app nativa para Android (Dioxus + Rust), API NestJS y frontend React 19. Órdenes de servicio, inventario de repuestos, caja, mecánicos y reportes. Proyecto privado a la venta por única vez."/>
+  <link rel="preload" as="image" href="images/home.png"/>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <img src="favicon.svg" alt="Workshop Management logo" class="brand-logo"/>
+        Workshop<span>Management</span>
+      </a>
+      <nav class="nav">
+        <a href="#hero">Inicio</a>
+        <a href="#features">Características</a>
+        <a href="#modules">Módulos</a>
+        <a href="#app-android">App para Android</a>
+        <a href="#gallery">Galería</a>
+        <a href="#videos">Videos</a>
+        <a href="#contact" class="btn btn-primary">Comprar licencia</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge"><svg class="icon"><use href="icons/workshop-pack.svg#sale"/></svg> Proyecto en venta</span>
+        <h1>Sistema de gestión de taller mecánico</h1>
+        <p>Backend en <strong>NestJS 11</strong> y frontend web en <strong>React 19 + Vite</strong>. Órdenes de servicio, inventario de repuestos, caja, asignación de mecánicos, clientes y reportes. Proyecto privado a la venta por única vez. Incluye app nativa para Android.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary btn-large">Solicitar información</a>
+          <a href="#videos" class="btn btn-outline">Ver demostración</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <video class="hero-video" autoplay muted loop playsinline poster="images/home.png">
+          <source src="videos/promo-sin-bgm.mp4" type="video/mp4"/>
+          Tu navegador no soporta video.
+        </video>
+        <p class="video-caption">Vista rápida del sistema de taller en funcionamiento</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="container">
+      <h2 class="section-title">¿Qué incluye el proyecto?</h2>
+      <div class="features-grid">
+        <div class="card">
+          <h3><svg class="icon"><use href="icons/workshop-pack.svg#shield"/></svg> API fullstack NestJS</h3>
+          <p>Backend en NestJS 11 + Sequelize 6 con PostgreSQL. JWT en cookies httpOnly, 2FA (TOTP + WebAuthn), RBAC, rate limiting y encriptación AES-256-GCM.</p>
+        </div>
+        <div class="card">
+          <h3><svg class="icon"><use href="icons/workshop-pack.svg#checkBoxOn"/></svg> Frontend React 19</h3>
+          <p>Web en React 19 + Vite con React Compiler, TanStack Query v5, Zustand y react-hook-form. 42 páginas de módulos listos para usar.</p>
+        </div>
+        <div class="card">
+          <h3><svg class="icon"><use href="icons/workshop-pack.svg#operations"/></svg> Dockerizado para producción</h3>
+          <p>Docker Compose con PostgreSQL y Redis. Despliegue en un solo comando en cualquier VPS o la nube.</p>
+        </div>
+        <div class="card">
+          <h3><svg class="icon"><use href="icons/workshop-pack.svg#camera"/></svg> 69 screenshots + manual</h3>
+          <p>Documentación visual completa por módulo y manual de usuario en HTML y PDF.</p>
+        </div>
+        <div class="card">
+          <h3><svg class="icon"><use href="icons/workshop-pack.svg#analytic"/></svg> 15+ tipos de reportes</h3>
+          <p>Órdenes por mecánico, inventario de repuestos, márgenes, clientes top, vencimientos, stock bajo y kardex.</p>
+        </div>
+        <div class="card">
+          <h3><svg class="icon"><use href="icons/workshop-pack.svg#code"/></svg> Código fuente completo</h3>
+          <p>Backend NestJS, frontend React y app Android (Dioxus + Rust). Todo listo para compilar y desplegar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules" class="modules bg-light">
+    <div class="container">
+      <h2 class="section-title">Módulos del sistema web</h2>
+      <div class="modules-grid">
+        <div class="module-col">
+          <h4><svg class="icon" style="margin-right:6px;"><use href="icons/workshop-pack.svg#shield"/></svg> Seguridad</h4>
+          <ul>Auth · Usuarios · Roles · Auditoría · JWT · 2FA · Validación de permisos</ul>
+        </div>
+        <div class="module-col">
+          <h4><svg class="icon" style="margin-right:6px;"><use href="icons/workshop-pack.svg#catalog"/></svg> Catálogos</h4>
+          <ul>Repuestos · Proveedores · Impuestos · Categorías · Vehículos</ul>
+        </div>
+        <div class="module-col">
+          <h4><svg class="icon" style="margin-right:6px;"><use href="icons/workshop-pack.svg#operations"/></svg> Taller</h4>
+          <ul>Órdenes de servicio · Recepción · Asignación de mecánicos · Cierre de orden · Caja</ul>
+        </div>
+        <div class="module-col">
+          <h4><svg class="icon" style="margin-right:6px;"><use href="icons/workshop-pack.svg#customersAndVehicles"/></svg> Clientes</h4>
+          <ul>Clientes · Vehículos · Créditos y cobranzas</ul>
+        </div>
+        <div class="module-col">
+          <h4><svg class="icon" style="margin-right:6px;"><use href="icons/workshop-pack.svg#analytic"/></svg> Reportes</h4>
+          <ul>Dashboard · Órdenes por mecánico · Inventario · Márgenes · Stock bajo · Vencimientos</ul>
+        </div>
+        <div class="module-col">
+          <h4><svg class="icon" style="margin-right:6px;"><use href="icons/workshop-pack.svg#infrastructure"/></svg> Infraestructura</h4>
+          <ul>Archivos · Salud del sistema · Notificaciones · Tasas de cambio · Webhooks</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="app-android" class="app-android">
+    <div class="container">
+      <div class="app-header">
+        <div class="app-badge">
+          <svg class="icon"><use href="icons/workshop-pack.svg#mechanic"/></svg>
+          App nativa para Android
+        </div>
+        <h2 class="section-title">App para mecánicos en Android</h2>
+        <p class="section-sub">Incluida en el proyecto. Interfaz nativa dentro de un WebView de Android, con login biométrico, modo offline y sincronización con el servidor del taller.</p>
+      </div>
+
+      <div class="app-description">
+        <h3>¿Qué trae la app?</h3>
+        <p>La app móvil está construida con <strong>Dioxus 0.7 + Rust</strong> y corre dentro de un <strong>WebView nativo de Android</strong>. Toda la lógica de la interfaz corre en el teléfono y los datos se sincronizan con el backend cuando hay conexión. Sin red, la app guarda las acciones y las sincroniza al recuperar la conexión.</p>
+        <ul class="app-features">
+          <li><strong>Login:</strong> correo, contraseña y verificación en dos pasos (código de 6 dígitos).</li>
+          <li><strong>Modo offline:</strong> contraseña local (hash SHA-256) para entrar sin conexión a internet.</li>
+          <li><strong>Dashboard del mecánico:</strong> estado actual (trabajando, almuerzo, descanso, fin de jornada) con botones de cambio rápido.</li>
+          <li><strong>Órdenes de servicio:</strong> consultar órdenes asignadas con cliente, vehículo, descripción e importe.</li>
+          <li><strong>Recepción de vehículos:</strong> registrar entrada con cliente, vehículo, descripción del problema y foto de evidencia desde la cámara.</li>
+          <li><strong>Perfil:</strong> editar datos personales, cambiar correo y contraseña, configurar contraseña local.</li>
+          <li><strong>Configuración:</strong> tema claro/oscuro, URL del servidor de la API y actualización de la app vía <code>update.json</code> con verificación SHA-256.</li>
+          <li><strong>Menú inferior:</strong> cinco pestañas fijas — Inicio, Órdenes, Recepción, Perfil y Configuración.</li>
+        </ul>
+      </div>
+
+      <div class="app-screenshots">
+        <h3>Pantallas de la app</h3>
+        <div class="app-grid">
+          <figure class="app-figure" data-src="images/app/01-login.png" data-title="Pantalla de inicio de sesión">
+            <img src="images/app/01-login.png" alt="Pantalla de login de la app">
+            <figcaption>Pantalla de inicio de sesión.</figcaption>
+          </figure>
+          <figure class="app-figure" data-src="images/app/02-inicio.png" data-title="Inicio: estado del mecánico y botones de cambio">
+            <img src="images/app/02-inicio.png" alt="Dashboard del mecánico">
+            <figcaption>Inicio: estado del mecánico y botones de cambio.</figcaption>
+          </figure>
+          <figure class="app-figure" data-src="images/app/03-ordenes.png" data-title="Órdenes asignadas al mecánico">
+            <img src="images/app/03-ordenes.png" alt="Órdenes de servicio">
+            <figcaption>Órdenes asignadas al mecánico.</figcaption>
+          </figure>
+          <figure class="app-figure" data-src="images/app/04-recepcion.png" data-title="Recepción: formulario de captura del vehículo">
+            <img src="images/app/04-recepcion.png" alt="Recepción de vehículos">
+            <figcaption>Recepción: formulario de captura del vehículo.</figcaption>
+          </figure>
+          <figure class="app-figure" data-src="images/app/05-perfil.png" data-title="Perfil: datos, credenciales y contraseña local">
+            <img src="images/app/05-perfil.png" alt="Perfil de usuario">
+            <figcaption>Perfil: datos, credenciales y contraseña local.</figcaption>
+          </figure>
+          <figure class="app-figure" data-src="images/app/06-configuracion.png" data-title="Configuración: tema, URL de la API y actualizar app">
+            <img src="images/app/06-configuracion.png" alt="Configuración de la app">
+            <figcaption>Configuración: tema, URL de la API y actualizar app.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="app-tech">
+        <h3>Tecnología de la app</h3>
+        <div class="app-tech-grid">
+          <div class="tech-item">
+            <svg class="icon"><use href="icons/workshop-pack.svg#mechanic"/></svg>
+            <span>Dioxus 0.7 + Rust</span>
+          </div>
+          <div class="tech-item">
+            <span>WebView nativo Android</span>
+          </div>
+          <div class="tech-item">
+            <svg class="icon"><use href="icons/workshop-pack.svg#finger"/></svg>
+            <span>Login biométrico (huella)</span>
+          </div>
+          <div class="tech-item">
+            <span>Modo offline + sincronización</span>
+          </div>
+          <div class="tech-item">
+            <svg class="icon"><use href="icons/workshop-pack.svg#code"/></svg>
+            <span>Kotlin + Gradle (Android SDK 34)</span>
+          </div>
+          <div class="tech-item">
+            <svg class="icon"><use href="icons/workshop-pack.svg#infrastructure"/></svg>
+            <span>Actualización vía update.json + SHA-256</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2 class="section-title">Galería del sistema web</h2>
+      <p class="section-sub">Haz clic en cualquier pantalla para verla ampliada en pantalla completa.</p>
+      <div class="gallery-grid" id="gallery-grid">
+        <!-- Tarjetas generadas por JS; al hacer clic se abre el modal con la imagen -->
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" class="videos bg-light">
+    <div class="container">
+      <h2 class="section-title">Videos de demostración</h2>
+      <p class="section-sub">Videos reales del sistema en uso: gestión de taller, ciclo de órdenes, inventario, recepción y promo de la app Android.</p>
+      <div class="videos-grid" id="videos-grid">
+        <!-- Tarjetas generadas por JS; al hacer clic se abre el modal con el video -->
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 class="section-title">¿Listo para comprar?</h2>
+        <p>Contáctanos para adquirir la licencia del proyecto del Workshop Management (sistema web + app para Android) o solicitar más información.</p>
+        <div class="contact-item">
+          <strong>Correo:</strong> <a href="mailto:joseesteves199930@gmail.com">joseesteves199930@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <strong>Formas de pago:</strong> pago móvil, transferencia bancaria, Zelle o USDT/criptomonedas.
+        </div>
+        <div class="contact-item">
+          <strong>Soporte:</strong> Lunes a viernes, 8:00 a.m. – 6:00 p.m.
+        </div>
+        <p class="legal">Este software está protegido por derechos de autor. La redistribución no autorizada está prohibida.</p>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" novalidate>
+          <input type="hidden" name="contact" value="sales-page"/>
+          <div class="form-group">
+            <label>Nombre</label>
+            <input type="text" name="name" required placeholder="Tu nombre"/>
+          </div>
+          <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" name="email" required placeholder="correo@ejemplo.com"/>
+          </div>
+          <div class="form-group">
+            <label>Mensaje</label>
+            <textarea name="message" rows="5" required placeholder="¿Te interesa la app Android, el web o ambos?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+        </form>
+        <div class="form-ok" style="display:none;">¡Mensaje enviado! Te responderemos a la brevedad.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Workshop<span>Management</span></div>
+      <p>Sistema de gestión de taller mecánico con app para Android — proyecto en venta.</p>
+      <p class="footer-copy">&copy; 2026 Workshop Management. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div id="media-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Cerrar">✕</button>
+      <div class="modal-body">
+        <img id="modal-img" src="" alt="Pantalla del sistema" style="display:none; max-width: 90vw; max-height: 75vh; object-fit: contain; border-radius: var(--radius-md); border: 1px solid var(--color-border); background: #000;"/>
+        <video id="modal-video" controls style="display:none; max-width: 90vw; max-height: 75vh; border-radius: var(--radius-md); background: #000;"></video>
+      </div>
+      <p id="modal-title" style="margin-top: 10px; text-align: center; color: var(--color-text-secondary); font-size: 1rem;"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
